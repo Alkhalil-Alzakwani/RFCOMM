@@ -12,7 +12,7 @@ from typing import Callable, Optional, Protocol
 
 SERVICE_NAME = "CWI Bluetooth Chat"
 SERVICE_UUID = "7e4c2b8a-6d3f-4f2a-9c1b-5a8d7e6f0c21"
-MAX_FRAME_SIZE = 64 * 1024
+MAX_FRAME_SIZE = 64 * 1024 \* 1024  # 64 KiB
 
 
 class BluetoothSocket(Protocol):
