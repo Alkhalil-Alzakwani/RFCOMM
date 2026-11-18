@@ -30,7 +30,7 @@ class DiscoveredDevice:
 
 
 class BluetoothManager:
-    """RFCOMM operations isolated behind a small transport interface."""
+    """RFCOMM operations isolated behind a small transport interface.."""
 
     def __init__(self) -> None:
         self._bluetooth = None
